@@ -1,1 +1,1 @@
-Welcome to the OpenHES wiki!
+= Data Concentrator Plugin =
